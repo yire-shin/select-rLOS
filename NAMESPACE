@@ -1,3 +1,0 @@
-export(ms.rlos)
-S3method(print,msrlos)
-import(stats)

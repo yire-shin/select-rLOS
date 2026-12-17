@@ -1,6 +1,10 @@
+results/
 .Rhistory
 .RData
-.Ruserdata
 .Rproj.user/
-*.Rproj
-.DS_Store
+__pycache__/
+R/Lowestoft_1964_2014_R125.csv
+
+pilot_results/
+data/Pohang_rainfall.rds
+data/Lowestoft_*.csv

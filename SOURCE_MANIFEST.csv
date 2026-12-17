@@ -1,0 +1,64 @@
+file,sha256,origin,validation
+R/AIC1_model_rfix.R,64f4951c296e8080492816ee933329aa64dc1c7d8fe389e6a4b5e0700c74ad6d,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/AIC1_model_rfix_v2.R,345c303c3e7d04685c2e537cd617da912b0612ca73b60af48f3ba7abaa467ae8,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/Alteria_new_batch_20Aug26.R,4e32341e8d8ff0f3b9102201df4248c4e8563d0423a211fcd86013194d2deb70,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/Alteria_new_batch_20Aug26_v2.R,d6d6667d2a9130d080ad7c175f7e51af5368b72324ee6016aacfa01eeacb228c,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/EDtest_subs_16July26.R,954bffcf5c37ef11c074bac6e952d6ef6e590af74fda0c8b7792e8caa2832ddc,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/EDtest_subs_16July26_v5.R,140cc3bcfb263fc5edd83f8fa098aa662406234647a2519b96f3d69073f4c165,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/Lowestoft_largeR_analysis.R,1ad029ee17e7223181b5c6ca6c9d6f3ff6e78bf9cd9debadf4db60e8f85092cf,backup; default path made relative,retained; individual full-run validation not established
+R/benchmark_rlos_v4.R,b725dd6f2c1e53f9b2d4dbd9bb4b3acfea74ddfb6648e91a64130ca6da80580c,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/com.aic_10Aug26.R,deafb55867a9e5091e2228c0f1fb3594ad75d35904922c7fceb2a8168fac2ca7,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/com.aic_10Aug26_v2.R,fb8453b41cfd36fe1c271b83638c6a88971e188ae695b536d15a02dc47ab32d4,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/contam_rlosr_18July26.R,a1e554e8d7745e0d1ee8d9d732286580a0db8e4e4f97001a0fed79171cc2c22e,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/contam_rlosr_18July26_v2.R,c4e04d4be35252336c0e06dc0d4eb6713bb92f610e747a63096a5ca8a464bcec,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/contam_rlosr_18July26_v3.R,63bdf450a5d349fd7bb63ffb415b06a6f5b4ab412a8e34ea25ba5749bf1b185a,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/four_algo.simul_29July26_v3.R,caff4341d2f67214908e24323326c2ea639d8da35557990efa6064595a64ec15,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/four_algo.simul_29July26_v4.R,49d90ba3d4588551df5f7ec03c064e1f5cded8601f121d72494c2de1a812b217,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/four_algo.simul_29July26_v5.R,09b8e9b5011eb002f891642baafc791a47e2809de63c1babb87638f41c4314f7,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/median_mode_engine.R,f70f0df34d7938925a927fe03a6be39f811407508e680fdeeb96c63e4416e9b2,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/optr_find_24July26.R,87f6671a40a000be07abf893f5928c66ccec340152a1eff90a15f02bcb7827c1,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/optr_find_24July26_v2.R,3c1dc95f2a02f2f3c9c752b8b669ed05e7b287ed1611f164729d60b001bc5afe,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/presentation_helpers.R,d772762584bcd7e6f2d6c751339a08979e9ff571a11e6517119085b3a3d7dc6d,reproducibility driver/helper,author pilot passed; baseline numerical audit where applicable
+R/redtest_all_10Aug26.R,978a3f69144a6b335f7a467c5d193b1e3ff42360dea8957529d90d4702d58326,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/redtest_all_10Aug26_v6.R,330353ff6682bb481b38e217f87d31813680e838b8f42d84d081a3c0de6c236a,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/redtest_all_10Aug26_v7.R,c957794adb00e3fd11bab7b36d22a11b3f13c6fdc83a3d8c3ba4d643b9066797,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rgev.fit.park.final_v2.R,2d835d5f2565f2fe29cc2020dca9f8fabf99c22b279713586607557ea024fa3f,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rgev.fit.park_17Oct25.R,a2bc50fffd9d762b5d543fb37f0c51b79f88b2a622026a7e366aa41866efa5b3,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rgev2.fit.park.final.R,fcd140535cfd915b1afe5d5603b7b00459fa91047066bd608fb06e27b5f188a9,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rgev2.fit.park_22Aug25.R,8343e75a307ffd67c827150acc54aa01bc88520f0be7983210fdcf46b4fbc4da,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rggd.fit.park.final_v3.R,de7b47e0e8ea25f2073e5cddfe448d2277012fc6178df45f8a8f0919238ffb77,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rggd.fit.park_15Sep25.R,55fee5011c637e229d61301a0bc8c1717286d9c1f549aa7451508a31bd67c444,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rglo.fit.park.15Sep25.R,49c3f5d92a960aa223dc96de3cebaca8937f4ff945142a84f41b03eda68b606a,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rglo.fit.park.final_v2.R,3a3ad83ed4e96f813389ae449a005cbe841f1ff50483bf7c76ad03f4a16676bd,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rk3d.fit.park.final_v5.R,e2501168d003aeaf7e293799e57e5510544fb1eb35bde510c7468c945d201b4e,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rk3d.fit.park_15Sep25.R,820964f198276ce71bdf567c4ed22c567f0df5d9b64c0df6bddee0637b755407,2026-12-13 backup; private local path comment removed only,retained; individual full-run validation not established
+R/rk4d.fit.park.15Sep25.R,115a9aa535008077c553a3b73234704925aafe7eef80996abe814ce9c8c8addd,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rk4d.fit.park.v4.1_v2.R,e6820697d78daba8c01f739d1cb8184b65a36caad56a255d89c990a0efb1fcd6,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rwak_four_algo.simul_29July26_v3.R,a094bb84b613682e83fc6a6e13487375154c41fddd9f1ba2224218e7fd4e58b9,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rwak_four_algo.simul_29July26_v4.R,6926e73f5c4b259f52316d2dbea8f2b7c63e747478c0371a6240d9eab8f7bcab,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/rwak_four_algo.simul_29July26_v5.R,349c2955e614a990233fccb5e7a348294544dff624c767e2fd5960d34dbf6ced,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/sel_rmed_batch_11Aug26.R,1ebc616675a34ce0a4218dd2cd22f3e6e002579dcdd14519933b509e093ef12e,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/sel_rmed_batch_11Aug26_v2.R,242224f6dc99dbbf4324b4e3b515bc6beef14f9fd132db2c9d786924055fb074,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/sel_surv_batch_11Aug26.R,0ef39afbca1c8720ce33c8b7360c5e06b377c109d406d6cb5d49d9d04be7fc96,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/sel_surv_batch_11Aug26_v4.R,a73805c17402d165ef8ba28caba7aa425c1df44dff42642c62d378b080f5ef47,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/sel_surv_batch_11Aug26_v5.R,2c18df0efb48c055608ed0dc61378504535001a3b49f34fe6b2148afc3c6845f,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/simul_median_mode_3cores.R,83a06a75e8ff77f85f100a205fa976ee650650ff4b483cc940fec3e2a300b302,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/simul_parallel_3cores_v2.R,0e83f5779df202bb2a6f94e7f396726125654af0f20fc2255d3b816019ffcf96,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/simul_parallel_3cores_v3.R,e627c6df78f0982729bdc219ba2120c856d3ac6a4710b5b9c1a22feb8404852d,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/simul_parallel_3cores_v4.R,d9f2dcdd760b22bf51bf0d90b85a32f1a3850217746ec606bcbb6bb617fd3e16,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/source_rlos_v4.R,8ada077a52984c89dda00c257d25c6f2a03c65594dbafb1383354c4f0ee9fabb,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/source_rlos_v5.R,8947c3b2ceac3abf2a57325bcc4ba984dedd40f95757b6f11c0b17a9c85c197f,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/theta.req1_24July26.R,84a9ba9a7bea41336c2569afcfb85603b1ae5175b7f3cbd9987e9245c297cd32,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+R/theta.req1_24July26_v3.R,a2bc70cd1443b5dd8b4623d6eed56395485fd9c8f713e95b04c451f29658b8cb,2026-12-13 backup; unchanged,retained; individual full-run validation not established
+pilot_test.R,7bbcfdec950dbfb3537c3e03c4b64b0edc259463d7cb17a042406c16a490a8ba,author-tested UV16 pilot wrapper; UV17 numerical targets added,updated wrapper not rerun after target checks
+scripts/check_code.R,8ebe7efc6444f6260be3cf3ef32cc49b8f8fce08f4f5e1a5a97dbfa78cd045e2,reproducibility driver/helper,author pilot passed; baseline numerical audit where applicable
+scripts/prepare_lowestoft.py,442b802f4fe589fe98448d729193ec05178da1e36f9201a68f13b95815c7f355,preparation script / final packaging,retained; individual full-run validation not established
+scripts/render_pohang_figures.R,95aa215c002d563c321e5a8fddb1d8055e9b097fef02b53dca6e66115004ff3a,"UV17 validated fixed-h profile, SE and QQ implementation",author UV17 numerical rerun passed
+scripts/render_simulation.R,d4032c05ebb78d59324d4c2d6f124c2067cf45fe8e6dfb3e08b2aa54f7c79477,presentation script; UV17 comment labels updated only,author pilot passed; baseline numerical audit where applicable
+scripts/render_tables.R,4be09afc48a074476582265a262c202a8f9a4eb28f672caf2b2ed8d26aaa0a05,presentation script; UV17 comment labels updated only,author pilot passed; baseline numerical audit where applicable
+scripts/run_baseline.R,c23e0f1e25716fd15af765a2b95405b138369215a77940cdf0d84a0fafd169af,reproducibility driver/helper,retained; individual full-run validation not established
+scripts/run_lowestoft.R,c4df30d64b25813335dc73e0d79402f9ad51b49ce494f8223bb1c0ddfe449f34,reproducibility driver/helper,retained; individual full-run validation not established
+scripts/run_median_mode.R,8a3db310296f9ba4e8378d6f99013b21893eb04229f93cb6eb10869b093c05c4,reproducibility driver/helper,retained; individual full-run validation not established
+scripts/run_pohang.R,db345498f4399dc565b31285c8b7fb569ec93c278506ccbd1aea974839556992,reproducibility driver/helper,author pilot passed; baseline numerical audit where applicable
+scripts/run_sensitivity.R,66aa936824cd3722561418787352e6954b7a3c1c1491c8c01f7fb91248512d68,reproducibility driver/helper,retained; individual full-run validation not established
+scripts/verify_reference_results.R,443255ba0ab58fd6a735f6640450964bc10f2c9067b527050f8cdde804951477,reproducibility driver/helper,author pilot passed; baseline numerical audit where applicable

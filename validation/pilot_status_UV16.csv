@@ -1,0 +1,8 @@
+"step","status","seconds","detail"
+"01_check_code","PASS",1,"OK"
+"02_reference_results","PASS",0.95,"OK"
+"03_heatmaps","PASS",10.45,"OK"
+"04_tables","PASS",0.9,"OK"
+"05_pohang_selection","PASS",20.86,"OK"
+"06_pohang_figures","PASS",13.21,"OK"
+"07_small_simulation","PASS",42.58,"OK"

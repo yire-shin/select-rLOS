@@ -1,0 +1,7 @@
+# Data availability
+
+## Pohang rainfall (author-validation bundle only)
+The UV17 manuscript describes KMA station 138, daily precipitation in mm, 1949–2022, 74 annual blocks and the ten largest daily observations in descending order. The authors supplied two original R files. `Pohang_rainfall.rds` is a byte-for-byte copy of `Pohang_rainfall` (originally without extension). The separately supplied RDA was previously checked against the RDS. Only the RDS is retained for author validation. In the code-only bundle, supply this file locally after obtaining appropriate access. All 740 values are finite, nonnegative, and ordered within each row; range 16.4–516.4 mm. The row names in the originals are 1949–2022. No values were imputed or modified. Use the RDS by default. Confirm KMA redistribution permission before public upload. Source: https://data.kma.go.kr/ .
+
+## Lowestoft (optional; required to reproduce the sea-level application)
+Download the BODC processed ACD sea-level archive for Lowestoft. Run `python scripts/prepare_lowestoft.py INPUT_ZIP data` from the repository root. The script uses 1964–2014 annual blocks, excludes flagged observations, and selects peaks more than 30 hours apart on either side of a selected peak (60-hour window), retaining 125 per year. Raw and derived observations are not included in this bundle pending a redistribution check. Source: https://www.bodc.ac.uk/data/hosted_data_systems/sea_level/uk_tide_gauge_network/processed/ .
