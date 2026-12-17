@@ -56,7 +56,7 @@ Historical image filenames are retained. The model-family schematic (Main Figure
 
 ## Pohang rainfall application
 
-**Data source:** Korea Meteorological Administration (KMA), Weather Data Service, <https://data.kma.go.kr/>. Daily precipitation (mm), Pohang station (ID 138), Republic of Korea, 1949–2022. The authors extracted the ten largest daily precipitation observations in each calendar year (74 annual blocks). See `data/README.md` for the data format. Attribution alone does not establish redistribution permission for this particular dataset. The public code-only archive omits the observations; the author-check archive contains the original RDS. Obtain appropriate access before placing it locally at `data/Pohang_rainfall.rds`. The `.gitignore` excludes the data file to prevent accidental public commits. KMA policy: <https://data.kma.go.kr/cmmn/static/staticPage.do?page=pageCr>.
+**Data source:** Korea Meteorological Administration (KMA), Weather Data Service, <https://data.kma.go.kr/>. The Pohang dataset consists of daily precipitation extremes (mm) observed at Pohang station (ID 138), Republic of Korea, from 1949 to 2022. The ten largest daily precipitation observations in each calendar year were extracted and arranged in descending order, resulting in 74 annual blocks. The dataset is provided as `data/pohang.rds` to facilitate reproducibility of the real-data analysis presented in the manuscript. See `data/README.md` for further details.
 
 ```r
 source("scripts/run_pohang.R")
@@ -132,7 +132,7 @@ Sys.setenv(RLOS_PILOT_MODE = "quick")
 source("pilot_test.R")
 ```
 
-With the Pohang RDS available locally, use `"pohang"` for the application or `"all"` for the application plus four simulated datasets. The UV17 wrapper checks the fixed-h numerical results within small tolerances. Outputs are isolated in `pilot_results/`.
+Use `"pohang"` for the Pohang data application or `"all"` for the application plus four simulated datasets. The wrapper checks the fixed-h numerical results within small tolerances. Outputs are isolated in `pilot_results/`.
 
 ## Citation and permissions
 

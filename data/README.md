@@ -1,7 +1,42 @@
-# Data availability
+# Pohang Precipitation Data
 
-## Pohang rainfall (author-validation bundle only)
-The UV17 manuscript describes KMA station 138, daily precipitation in mm, 1949–2022, 74 annual blocks and the ten largest daily observations in descending order. The authors supplied two original R files. `Pohang_rainfall.rds` is a byte-for-byte copy of `Pohang_rainfall` (originally without extension). The separately supplied RDA was previously checked against the RDS. Only the RDS is retained for author validation. In the code-only bundle, supply this file locally after obtaining appropriate access. All 740 values are finite, nonnegative, and ordered within each row; range 16.4–516.4 mm. The row names in the originals are 1949–2022. No values were imputed or modified. Use the RDS by default. Confirm KMA redistribution permission before public upload. Source: https://data.kma.go.kr/ .
+## Data description
 
-## Lowestoft (optional; required to reproduce the sea-level application)
-Download the BODC processed ACD sea-level archive for Lowestoft. Run `python scripts/prepare_lowestoft.py INPUT_ZIP data` from the repository root. The script uses 1964–2014 annual blocks, excludes flagged observations, and selects peaks more than 30 hours apart on either side of a selected peak (60-hour window), retaining 125 per year. Raw and derived observations are not included in this bundle pending a redistribution check. Source: https://www.bodc.ac.uk/data/hosted_data_systems/sea_level/uk_tide_gauge_network/processed/ .
+The dataset `pohang.rds` contains the ten largest daily precipitation observations for each calendar year at Pohang station (ID 138), Republic of Korea, from 1949 to 2022.
+
+| Item | Description |
+|---|---|
+| Station | Pohang (KMA station 138) |
+| Variable | Daily precipitation |
+| Unit | mm |
+| Period | 1949–2022 |
+| Number of annual blocks | 74 |
+| Number of observations per block | 10 |
+| Total number of observations | 740 |
+| Data dimensions | 74 × 10 |
+| Range | 16.4–516.4 mm |
+| Ordering | Descending within each annual block |
+| File format | RDS |
+
+The row names correspond to the observation years. All observations are finite and nonnegative. No precipitation values were imputed or modified.
+
+## Loading the data
+
+From the repository root, the dataset can be loaded in R using:
+
+```r
+pohang <- readRDS("data/pohang.rds")
+```
+
+## Reproducing the analysis
+
+```bash
+Rscript scripts/run_pohang.R data/pohang.rds
+```
+
+## Data source
+
+Korea Meteorological Administration (KMA), Weather Data Service.
+
+- Data portal: https://data.kma.go.kr/
+- Copyright policy: https://data.kma.go.kr/cmmn/static/staticPage.do?page=pageCr

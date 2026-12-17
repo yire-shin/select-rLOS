@@ -1,7 +1,7 @@
 # New driver; requires the authors' original 74 x 10 rainfall matrix.
-# Run: Rscript scripts/run_pohang.R data/Pohang_rainfall.rds
+# Run: Rscript scripts/run_pohang.R data/pohang.rds
 args <- commandArgs(trailingOnly=TRUE)
-f <- if(length(args)) args[1] else "data/Pohang_rainfall.rds"
+f <- if(length(args)) args[1] else "data/pohang.rds"
 if(!file.exists(f)) stop("Missing original Pohang rainfall data: ",f)
 if(grepl("\\.csv$",f,ignore.case=TRUE)) {
   d <- read.csv(f,check.names=FALSE)

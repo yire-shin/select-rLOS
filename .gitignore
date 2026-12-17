@@ -8,3 +8,5 @@ R/Lowestoft_1964_2014_R125.csv
 pilot_results/
 data/Pohang_rainfall.rds
 data/Lowestoft_*.csv
+
+/data/pohang.rda

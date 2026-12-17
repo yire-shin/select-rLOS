@@ -5,7 +5,7 @@
 # Pohang station 138, daily precipitation (mm), 1949-2022.
 source('R/source_rlos_v4.R')
 e <- rlos.source('R','revised')
-x <- as.matrix(readRDS('data/Pohang_rainfall.rds'))
+x <- as.matrix(readRDS('data/pohang.rds'))
 stopifnot(identical(dim(x),c(74L,10L)),all(is.finite(x)))
 x <- x[,1:6,drop=FALSE]
 root <- 'results/figures'; dir.create(root,recursive=TRUE,showWarnings=FALSE)
